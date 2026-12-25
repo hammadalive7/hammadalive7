@@ -1,124 +1,64 @@
-<!-- Header Banner -->
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%" alt="Header Background"/>
-</div>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/room-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/room-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/room-dark.svg">
+  <img src="assets/room-light.svg" width="100%" alt="Pixel art of a developer room. A sign says Hammad Ali, the monitor runs Flutter builds and test phones stand on a shelf.">
+</picture>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/about-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/about-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <img src="assets/about-light.svg" width="100%" alt="Hammad Ali. Mobile and product engineer, co-founder of Devupix. I design, build and ship iOS and Android apps, from the first idea to the store release. I take care of the parts that have to be right: payments that never charge twice, bookings that never collide, and data that survives a bad connection. Islamabad, Pakistan. Clients in the US, Germany, UK and Portugal.">
+</picture>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/stats-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="100%" alt="30+ apps shipped, 80+ clients, 127k+ store downloads, and my best GitHub streak.">
+</picture>
 
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=I+am+Hammad+Ali+%F0%9F%91%8B;30%2B+Shipped+Apps+📱;80%2B+Global+Clients+🌍;Flutter+Developer+💻&center=true&size=30&width=800&height=80&color=FF3366&vCenter=true&pause=1000" alt="Typing SVG">
-  </a>
-</h1>
+<p align="center">
+  <a href="https://hammadalive.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" width="160" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/hammadalive/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="160" alt="LinkedIn"></picture></a>
+  <a href="https://www.fiverr.com/hammadalive2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-fiverr-dark.svg"><img src="assets/link-fiverr-light.svg" width="160" alt="Hire me on Fiverr"></picture></a>
+  <a href="mailto:hammadali1810@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" width="160" alt="Email me"></picture></a>
+</p>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=hammadalive7&style=for-the-badge&color=FF3366" alt="Profile Views" />
-</div>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/experience-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/experience-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
+  <img src="assets/experience-light.svg" width="100%" alt="Experience. 2026 to now: Co-founder and lead mobile engineer, Devupix. 2025 to 2026: Lead mobile engineer for Agent Polar, MOTIV MOUSE LLC. 2024 to 2025: Flutter developer, full-time, CodedHarmony. 2023 to now: Freelance software engineer, Fiverr and Upwork. 2020 to 2024: Bachelor's in Computer Science, Air University.">
+</picture>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/apps-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/apps-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/apps-dark.svg">
+  <img src="assets/apps-light.svg" width="100%" alt="Apps in the stores">
+</picture>
 
-<br/>
+<p align="center">
+  <a href="https://apps.apple.com/us/app/agent-polar/id6756155827"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-agent-polar-dark.svg"><img src="assets/app-agent-polar-light.svg" width="412" alt="Agent Polar. Learn cybersecurity, Python and AI with missions, XP and leaderboards. 4.9 on the App Store."></picture></a>
+  <a href="https://apps.apple.com/us/app/atuspa-wellness-beauty/id6761166634"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-atuspa-dark.svg"><img src="assets/app-atuspa-light.svg" width="412" alt="ATuSpa. Wellness marketplace in Tenerife. Two people can never book the same time slot."></picture></a>
+  <a href="https://apps.apple.com/us/app/curenatural-ayurveda/id6749324237"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-curenatural-dark.svg"><img src="assets/app-curenatural-light.svg" width="412" alt="CureNatural. Personal Ayurveda plans for food, herbs and exercise, with an AI recipe generator."></picture></a>
+  <a href="https://apps.apple.com/us/app/prayer-wall-hope-rises/id6828360206"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-prayer-wall-dark.svg"><img src="assets/app-prayer-wall-light.svg" width="412" alt="Prayer Wall. A prayer community for Hope Rises. Flutter and Supabase, with a Next.js dashboard."></picture></a>
+  <a href="https://apps.apple.com/us/app/lookup-focus-app-to-unplug/id6742800483"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-lookup-dark.svg"><img src="assets/app-lookup-light.svg" width="412" alt="LookUp. Locks your apps until you do something real, like a short walk or a photo of the sky."></picture></a>
+  <a href="https://play.google.com/store/apps/details?id=ai.foodjournal.calories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-food-journal-dark.svg"><img src="assets/app-food-journal-light.svg" width="412" alt="Food Journal. Log a meal with text, a photo or your voice. AI counts the calories and explains how."></picture></a>
+</p>
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="60%">
-        <h2>💫 About Me</h2>
-        <p><b>I am a dedicated Software Engineer and Mobile Application Developer with over 3 years of professional experience. My expertise lies in architecting and developing robust, user-centric mobile solutions.</b></p>
-        <p><b>With a proven track record of delivering high-quality applications for a diverse global clientele, I consistently exceed expectations in performance, scalability, and design. I build with intention - each tool chosen for performance, scalability, and developer experience.</b></p>
-        <br/>
-        <p><b>🌍 Portfolio: <a href="https://hammadalive.vercel.app/" target="_blank">hammadalive.me</a></b></p>
-        <p><b>💼 Fiverr: <a href="https://www.fiverr.com/hammadalive2" target="_blank">Available for Work</a></b></p>
-        <p><b>📫 Email: <a href="mailto:hammadali1810@gmail.com">hammadali1810@gmail.com</a></b></p>
-      </td>
-      <td width="40%" align="center">
-        <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding GIF" width="100%" />
-      </td>
-    </tr>
-  </table>
-</div>
+Also on Google Play: [Agent Polar](https://play.google.com/store/apps/details?id=com.agentpolar.app), [ATuSpa](https://play.google.com/store/apps/details?id=com.atuspa3.shebeauty), [CureNatural](https://play.google.com/store/apps/details?id=com.ayurveda.curenatural), [Prayer Wall](https://play.google.com/store/apps/details?id=com.hoperises.prayerwall). More apps are in my [portfolio](https://hammadalive.vercel.app/).
 
-<br/>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/stack-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Stack. Mobile: Flutter, Dart, Riverpod, BLoC, Provider, GetX, Clean arch and MVVM, React Native, Swift. Backend and data: Firebase, Supabase, Node.js, FastAPI, PostgreSQL, MongoDB, REST and GraphQL, SQLite, Hive. Payments and release: Stripe, RevenueCat, In-app purchases, App Store Connect, Google Play Console, Codemagic, GitHub Actions, Git and GitHub, Crashlytics DevTools. AI and ML: Python, TensorFlow Lite, OpenAI API, LangChain, RAG systems, MCP servers. Web and tools: TypeScript, React, Next.js, Tailwind CSS, Figma, Postman, Jira, Android Studio, C and C++.">
+</picture>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/year-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/year-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg">
+  <img src="assets/year-light.svg" width="100%" alt="My year in code, drawn as a small city. Each block is one day.">
+</picture>
 
-## 🚀 Featured Projects
-
-Here are a few selected projects that reflect my passion for building scalable, high-performance applications that solve real problems:
-
-*   📱 **[KinectionAI](https://hammadalive.vercel.app/projects/kinection-ai)** - A personal growth app with an AI assistant offering tailored guidance for psychological education and emotional well-being.
-*   🌿 **[CureNatural](https://hammadalive.vercel.app/projects/cure-natural)** - An Ayurveda wellness app with personalized plans for nutrition, herbs, exercise, and mindfulness.
-*   🎨 **[ThemeCloud](https://hammadalive.vercel.app/projects/themecloud)** - Home-screen personalization for iPhone featuring themes, custom icons, widgets, and wallpapers.
-*   ⛩️ **[AnimeQuiz](https://hammadalive.vercel.app/projects/anime-quiz)** - A competitive trivia game for anime fans spanning shows, characters, and themes.
-
-<br/>
-
-## 👨‍💻 What I Do Best
-
-*   **Mobile App Development:** Building high-performance, cross-platform apps using **Flutter** and **React Native** with clean architecture and smooth UX.
-*   **Web Applications:** Creating responsive web applications with **React** and modern tooling.
-*   **API Integration:** Seamlessly integrating REST APIs, Firebase, and third-party services.
-
-<br/>
-
-## 🛠️ Skills & Technologies
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,react,firebase,github,git,c,py,html,css,js,androidstudio,vscode&perline=7" alt="Skills" />
-</div>
-
-<br/>
-
-## 💬 What My Clients Say
-
-> *"Hamad is absolutely an exceptional developer. He has great insights. He understands what you want and even his first delivery is perfect, bug free... He is timely and very cooperative."*
-
-> *"Hammad Ali did an outstanding job with our app design! His professionalism, creativity, and visual appeal were top-notch... Great job, fast delivery."*
-
-<br/>
-
-## 🤝 Connect with me
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/hammadalive/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://twitter.com/hammadalive786" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
-  <a href="https://instagram.com/hammad_alive" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://www.facebook.com/profile.php?id=100045310204234&mibextid=ZbWKwL" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="https://www.fiverr.com/hammadalive2" target="_blank">
-    <img src="https://img.shields.io/badge/Fiverr-00B22D?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" />
-  </a>
-</div>
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%">
-        <img src="https://github-readme-stats.vercel.app/api?username=hammadalive7&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="Hammad's GitHub stats" width="100%" />
-      </td>
-      <td width="50%">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=hammadalive7&theme=radical&hide_border=true&background=0D1117" alt="Hammad's Streak stats" width="100%" />
-      </td>
-    </tr>
-  </table>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hammadalive7&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" width="80%" />
-</div>
-
-<br/>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=hammadalive7&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="Trophies" />
-</div>
-
-<div align="center">
-  <br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="Footer"/>
-</div>
+Each block is one day. Most of my work is in private client repositories. This picture updates every day.
