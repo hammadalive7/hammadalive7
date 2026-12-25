@@ -52,7 +52,7 @@ Also on Google Play: [Agent Polar](https://play.google.com/store/apps/details?id
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-phone.svg">
   <source media="(max-width: 600px)" srcset="assets/stack-light-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="What I work with. Mobile: Flutter, Dart, Swift, React Native, Riverpod, BLoC, GetX. Backend: Firebase, Supabase, REST APIs, Node.js, FastAPI, Next.js. Payments: Stripe, RevenueCat, in-app purchases, subscriptions. AI: TensorFlow Lite, LangChain, OpenAI APIs, RAG, chatbots. Release: Codemagic CI/CD, staged rollouts, forced updates, Crashlytics.">
+  <img src="assets/stack-light.svg" width="100%" alt="Stack. Mobile: Flutter, Dart, Riverpod, BLoC, Provider, GetX, Clean arch and MVVM, React Native, Swift. Backend and data: Firebase, Supabase, Node.js, FastAPI, PostgreSQL, MongoDB, REST and GraphQL, SQLite, Hive. Payments and release: Stripe, RevenueCat, In-app purchases, App Store Connect, Google Play Console, Codemagic, GitHub Actions, Git and GitHub, Crashlytics DevTools. AI and ML: Python, TensorFlow Lite, OpenAI API, LangChain, RAG systems, MCP servers. Web and tools: TypeScript, React, Next.js, Tailwind CSS, Figma, Postman, Jira, Android Studio, C and C++.">
 </picture>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/year-dark-phone.svg">

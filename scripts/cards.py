@@ -38,13 +38,46 @@ EXPERIENCE = [
     ("2023 to now", "Fiverr and Upwork", "Freelance software engineer"),
     ("2020 to 2024", "Air University", "Bachelor's in Computer Science"),
 ]
+# Every tool from the portfolio: (logo, name). "/" starts a second line.
+# A logo is a key in assets/logos.json (official logos) or in ICONS (pixel art).
 STACK = [
-    ("Mobile", "Flutter, Dart, Swift, React Native, Riverpod, BLoC, GetX"),
-    ("Backend", "Firebase, Supabase, REST APIs, Node.js, FastAPI, Next.js"),
-    ("Payments", "Stripe, RevenueCat, in-app purchases, subscriptions"),
-    ("AI", "TensorFlow Lite, LangChain, OpenAI APIs, RAG, chatbots"),
-    ("Release", "Codemagic CI/CD, staged rollouts, forced updates, Crashlytics"),
+    ("Mobile", [
+        ("flutter", "Flutter"), ("dart", "Dart"), ("riverpod", "Riverpod"), ("bloc", "BLoC"), ("provider", "Provider"),
+        ("getx", "GetX"), ("layers", "Clean arch/and MVVM"), ("react", "React/Native"), ("swift", "Swift"),
+    ]),
+    ("Backend/and data", [
+        ("firebase", "Firebase"), ("supabase", "Supabase"), ("nodedotjs", "Node.js"), ("fastapi", "FastAPI"), ("postgresql", "PostgreSQL"),
+        ("mongodb", "MongoDB"), ("graphql", "REST and/GraphQL"), ("sqlite", "SQLite"), ("hive", "Hive"),
+    ]),
+    ("Payments/and release", [
+        ("stripe", "Stripe"), ("revenuecat", "RevenueCat"), ("coin", "In-app/purchases"), ("appstore", "App Store/Connect"),
+        ("googleplay", "Google Play/Console"), ("codemagic", "Codemagic"), ("githubactions", "GitHub/Actions"), ("git", "Git and/GitHub"),
+        ("bug", "Crashlytics/DevTools"),
+    ]),
+    ("AI and ML", [
+        ("python", "Python"), ("tensorflow", "TensorFlow/Lite"), ("spark", "OpenAI API"), ("langchain", "LangChain"),
+        ("search", "RAG/systems"), ("modelcontextprotocol", "MCP/servers"),
+    ]),
+    ("Web and/tools", [
+        ("typescript", "TypeScript"), ("react", "React"), ("nextdotjs", "Next.js"), ("tailwindcss", "Tailwind/CSS"), ("figma", "Figma"),
+        ("postman", "Postman"), ("jira", "Jira"), ("androidstudio", "Android/Studio"), ("cplusplus", "C and C++"),
+    ]),
 ]
+ICONS = {
+    "riverpod": ["............", "..1111......", ".11..11.....", ".1....1.....", ".11..11222..", "..1111...2..", ".........2..", "......3333..", ".....33..33.", ".....3....3.", ".....33..33.", "......3333.."],
+    "bloc": ["............", "....2222....", "...233332...", "...233332...", "...233332...", "....2222....", ".1111..1111.", "133331133331", "133331133331", "133331133331", ".1111..1111.", "............"],
+    "provider": ["............", "....1111....", "....1331....", "....1111....", ".....22.....", ".....22.....", "..22222222..", "..2..22..2..", ".111.11.111.", ".131.33.131.", ".111.11.111.", "............"],
+    "layers": [".....11.....", "...111111...", ".1111111111.", "...111111...", ".2...11...2.", ".222....222.", "...222222...", ".3...22...3.", ".333....333.", "...333333...", ".....33.....", "............"],
+    "coin": ["....1111....", "..11222211..", ".1222112221.", ".1221111221.", "122112221221", "122111122221", "122221111221", "122122211221", ".1221111221.", ".1222112221.", "..11222211..", "....1111...."],
+    "bug": ["..1......1..", "...1....1...", "....2222....", "...222222...", "1.22322322.1", ".1222222221.", "..22322322..", "112222222211", "..22322322..", ".1222222221.", "1..222222..1", "....2222...."],
+    "spark": ["....1.......", "....1.......", "...111......", ".1111111..2.", "...111....2.", "....1...2222", "....1.....2.", ".......3..2.", ".......3....", ".....33333..", ".......3....", ".......3...."],
+    "search": ["111111111...", "122222221...", "121112221...", "12222.3333..", "121123....3.", "122223....3.", "121123....3.", "122223....3.", "1222223333..", "11111111.33.", "..........33", "...........3"],
+}
+ICON_COLORS = {
+    "riverpod": ("#54c5f8", "#8b96a5", "#5b8cff"), "bloc": ("#54c5f8", "#3ddc84", "#2b789f"), "provider": ("#ff8a5b", "#8b96a5", "#ffd27a"),
+    "layers": ("#3ddc84", "#54c5f8", "#b07cff"), "coin": ("#d9971f", "#ffd27a", "#d9971f"), "bug": ("#8b96a5", "#ff6b57", "#5a1c18"),
+    "spark": ("#ffd27a", "#54c5f8", "#b07cff"), "search": ("#8b96a5", "#f6e4bd", "#3ddc84"),
+}
 APPS = [
     ("agent-polar", "Agent Polar", "Learn cybersecurity, Python and AI with missions, XP and leaderboards.", "4.9 on the App Store"),
     ("atuspa", "ATuSpa", "Wellness marketplace in Tenerife. Two people can never book the same time slot.", ""),
@@ -57,9 +90,9 @@ STORES = {"lookup": "iPhone", "food-journal": "Android"}
 BUTTONS = [("portfolio", "Portfolio"), ("linkedin", "LinkedIn"), ("fiverr", "Hire me on Fiverr"), ("email", "Email me")]
 
 THEMES = {
-    "dark": dict(card="#12171f", line="#252d39", ink="#f3f1ea", soft="#aab4c0", dim="#8b96a5", green="#3ddc84", frame="#f6e4bd",
+    "dark": dict(card="#12171f", slot="#1a212c", line="#252d39", ink="#f3f1ea", soft="#aab4c0", dim="#8b96a5", green="#3ddc84",
                  year=["#1d2430", "#12492f", "#1a7a49", "#2bb56a", "#7df0ae"]),
-    "light": dict(card="#fbf8f1", line="#e4dac6", ink="#2a1d2e", soft="#54505c", dim="#6d6875", green="#137a45", frame="#8a5433",
+    "light": dict(card="#fbf8f1", slot="#ffffff", line="#e4dac6", ink="#2a1d2e", soft="#54505c", dim="#6d6875", green="#137a45",
                   year=["#e6decd", "#b7e3c6", "#6fc793", "#2b9d60", "#0f5f37"]),
 }
 FONTS = {"Z": ("jersey-400", 400), "I": ("inter-400", 400), "B": ("inter-700", 700), "M": ("mono-500", 500)}
@@ -107,26 +140,22 @@ def save(name, width, height, label, body, css="", gap=0):
 
 def about(data, mode, phone):
     c = THEMES[mode]
-    face = json.loads((ASSETS / "portrait.json").read_text())
-    picture = Layer()
-    picture.art(0, 0, face["rows"], face["colors"])
-    width, unit = (420, 2.5) if phone else (880, 3.5)
-    side = 44 * unit
-    px, py = width - side - (26 if phone else 34), 28 if phone else 30
-    size, room = (16, 372) if phone else (17, 640)
-    role = ["Mobile and product", "engineer, co-founder", "of Devupix"] if phone else [ROLE]
-    lines = wrap(ABOUT, room, size)
-    y0 = py + side + 46 if phone else 140
-    end = y0 + (len(lines) - 1) * (size + 8) + 34
-    height = round(end + 22)
-    body = [panel(c, width, height), title(c, 24, 44, "About"), text(24, 80, 30, c["ink"], NAME, "B")]
-    py = py if phone else (height - side) / 2
-    body.append(f'<path fill="{c["frame"]}" d="M{px - 5} {py - 5}h{side + 10}v{side + 10}h-{side + 10}z"/>')
-    body.append(f'<g transform="translate({px} {py}) scale({unit})" shape-rendering="crispEdges">{picture.svg()}</g>')
-    body += [text(24, 106 + i * 20, 15 if phone else 17, c["ink"], line) for i, line in enumerate(role)]
-    body += [text(24, y0 + i * (size + 8), size, c["soft"], line) for i, line in enumerate(lines)]
-    body.append(text(24, end, 12.5 if phone else 14, c["dim"], PLACE if phone else f"{PLACE}    {CLIENTS}", "M"))
-    save(card("about", mode, phone), width, height, f"{NAME}. {ROLE}. {ABOUT} {PLACE}. {CLIENTS}.", body, gap=6)
+    width = 420 if phone else 880
+    size, room = (16, 372) if phone else (18, 822)
+    body, y = [title(c, 24, 44, "About"), text(24, 82, 30, c["ink"], NAME, "B")], 110
+    for i, line in enumerate(wrap(ROLE, room, 16 if phone else 18)):
+        y += 22 if i else 0
+        body.append(text(24, y, 16 if phone else 18, c["ink"], line))
+    y += 36
+    for i, line in enumerate(wrap(ABOUT, room, size)):
+        y += size + 9 if i else 0
+        body.append(text(24, y, size, c["soft"], line))
+    y += 36
+    for i, line in enumerate((PLACE, CLIENTS) if phone else (f"{PLACE}    {CLIENTS}",)):
+        y += 20 if i else 0
+        body.append(text(24, y, 13 if phone else 14.5, c["dim"], line, "M"))
+    height = y + 24
+    save(card("about", mode, phone), width, height, f"{NAME}. {ROLE}. {ABOUT} {PLACE}. {CLIENTS}.", [panel(c, width, height)] + body, gap=6)
 
 
 def longest_streak(days):
@@ -191,23 +220,70 @@ def year(data, mode, phone):
     save(card("year", mode, phone), width, height, f"My year in code: {total} contributions on {active} active days. Each block is one day.", body, gap=6)
 
 
+def light(color):
+    """Relative luminance, 0 for black and 1 for white."""
+    parts = [int(color[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    parts = [v / 12.92 if v <= 0.04045 else ((v + 0.055) / 1.055) ** 2.4 for v in parts]
+    return 0.2126 * parts[0] + 0.7152 * parts[1] + 0.0722 * parts[2]
+
+
+def readable(color, ground, ink):
+    """Keeps a brand color, but moves it until it is easy to see on the slot."""
+    if max(int(color[i:i + 2], 16) for i in (1, 3, 5)) < 80:
+        return ink
+    toward = 255 if light(ground) < 0.5 else 0
+    for _ in range(40):
+        a, b = sorted((light(color), light(ground)))
+        if (b + 0.05) / (a + 0.05) >= (3.6 if toward else 2.4):
+            break
+        color = "#" + "".join(f"{round(int(color[i:i + 2], 16) * 0.95 + toward * 0.05):02x}" for i in (1, 3, 5))
+    return color
+
+
 def stack(data, mode, phone):
+    """Every tool in its own slot, like an inventory in a game."""
     c = THEMES[mode]
-    width = 420 if phone else 880
-    body, y = [title(c, 24, 44, "What I work with")], 84
-    for name, tools in STACK:
+    logos = json.loads((ASSETS / "logos.json").read_text())
+    width, columns = (420, 3) if phone else (880, 9)
+    left, pitch, tall = (24, 124, 92) if phone else (138, 80, 98)
+    slot, edge = (c["slot"], c["line"])
+    body, spots, y = [title(c, 24, 44, "Stack")], [], 78 if phone else 72
+    total = f"{sum(len(tools) for _, tools in STACK)} tools"
+    body.append(text(width - 24, 43, 21, c["dim"], total.upper(), "Z", ' text-anchor="end" letter-spacing=".6"'))
+    for group, tools in STACK:
         if phone:
-            body.append(text(24, y, 24, c["ink"], name, "Z", ' letter-spacing=".5"'))
-            for line in wrap(tools, 384, 15):
-                y += 23
-                body.append(text(24, y, 15, c["soft"], line))
-            y += 34
+            body.append(text(24, y + 12, 25, c["ink"], group.replace("/", " "), "Z", ' letter-spacing=".5"'))
+            y += 28
         else:
-            body.append(text(24, y, 25, c["ink"], name, "Z", ' letter-spacing=".5"'))
-            body.append(text(152, y, 17, c["soft"], tools))
-            y += 34
-    height = y - (10 if phone else 8)
-    save(card("stack", mode, phone), width, height, "What I work with. " + ". ".join(f"{a}: {b}" for a, b in STACK), [panel(c, width, height)] + body, gap=6)
+            for i, line in enumerate(group.split("/")):
+                body.append(text(24, y + (24 if "/" in group else 34) + i * 22, 25, c["ink"], line, "Z", ' letter-spacing=".5"'))
+        for i, (logo, name) in enumerate(tools):
+            middle = left + (i % columns) * pitch + pitch / 2
+            x, v = middle - 26, y + i // columns * tall
+            spots.append((x, v))
+            shape = "M4 0h44v4h4v44h-4v4h-44v-4h-4v-44h4z"
+            body.append(f'<g transform="translate({x:g} {v:g})"><path fill="{edge}" d="{shape}"/><path fill="{slot}" d="M4 2h44v2h2v44h-2v2h-44v-2h-2v-44h2z"/>')
+            if logo in logos:
+                fill = readable(logos[logo]["hex"].lower(), slot, c["ink"])
+                body.append(f'<path fill="{fill}" transform="translate(12 12) scale(1.1667)" d="{logos[logo]["d"]}"/></g>')
+            else:
+                art = Layer()
+                shades = [readable(k, slot, c["ink"]) if logo != "coin" else k for k in ICON_COLORS[logo]]
+                art.art(0, 0, ICONS[logo], dict(zip("123", shades)))
+                body.append(f'<g transform="translate(11 11) scale(2.5)" shape-rendering="crispEdges">{art.svg()}</g></g>')
+            for k, line in enumerate(name.split("/")):
+                body.append(text(middle, v + 67 + k * 14, 12.5, c["soft"], line, "I", ' text-anchor="middle"'))
+        y += -(-len(tools) // columns) * tall + (10 if phone else 0)
+    # A cursor visits the slots one by one
+    x0, y0 = spots[0]
+    stops = "".join(f"{i * 100 / len(spots):.2f}%{{transform:translate({x - x0:g}px,{v - y0:g}px)}}" for i, (x, v) in enumerate(spots))
+    corner = "M-4-4h14v4h-10v10h-4zM42-4h14v14h-4v-10h-10zM-4 42h4v10h10v4h-14zM52 42h4v14h-14v-4h10z"
+    body.append(f'<g transform="translate({x0:g} {y0:g})"><path class="cur" fill="{c["green"]}" d="{corner}"/></g>')
+    css = (f".cur{{opacity:0}}@media (prefers-reduced-motion:no-preference){{.cur{{opacity:1;animation:cur {len(spots) * 0.7:.1f}s steps(1) infinite}}}}"
+           f"@keyframes cur{{{stops}}}")
+    height = round(y + (2 if phone else 4))
+    label = "Stack. " + ". ".join(f"{g.replace('/', ' ')}: " + ", ".join(n.replace("/", " ") for _, n in tools) for g, tools in STACK)
+    save(card("stack", mode, phone), width, height, label, [panel(c, width, height)] + body, css, gap=6)
 
 
 def experience(data, mode, phone):
