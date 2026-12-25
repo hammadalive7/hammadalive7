@@ -1,10 +1,27 @@
-<img src="assets/hero.svg" width="100%" alt="Hammad Ali. I build mobile apps in Flutter and take them to the App Store and Google Play.">
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Hammad Ali. Flutter and mobile app developer in Islamabad, Pakistan. 127k+ store downloads, 30+ apps shipped for iPhone and Android, 80+ clients. I lead a small team for design, web, backend and testing.">
+</picture>
 
-I am a mobile developer in Islamabad, Pakistan. I have shipped 30+ apps for 80+ clients, with 127k+ store downloads.
-
-I build new apps, and I fix apps that AI tools or other developers left half done. I lead a small team for design, web, backend and testing.
+I build new apps, and I fix apps that AI tools or other developers left half done.
 
 **[Portfolio](https://hammadalive.vercel.app/)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/hammadalive/)** &nbsp;&nbsp; **[Hire me on Fiverr](https://www.fiverr.com/hammadalive2)** &nbsp;&nbsp; **[hammadali1810@gmail.com](mailto:hammadali1810@gmail.com)**
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/stats-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="100%" alt="My GitHub numbers and main languages. Most of my public repos are in Dart.">
+</picture>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/streak-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/streak-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg">
+  <img src="assets/streak-light.svg" width="100%" alt="My contribution calendar for the last year, with my current and longest streak.">
+</picture>
 
 ## Apps in the stores
 

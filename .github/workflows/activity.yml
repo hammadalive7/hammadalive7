@@ -1,9 +1,14 @@
-name: Update activity picture
+name: Update profile pictures
 
 on:
   schedule:
     - cron: "23 3 * * *"
   workflow_dispatch:
+    inputs:
+      header:
+        description: Draw the header again too
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -13,14 +18,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Draw assets/activity.svg
+      - name: Draw the pictures
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/activity.py
-      - name: Save the picture if it changed
         run: |
-          git diff --quiet assets/activity.svg && exit 0
+          python3 scripts/sections.py ${{ inputs.header && '--all' || '' }}
+          python3 scripts/activity.py
+      - name: Save the pictures if they changed
+        run: |
+          git add assets
+          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update activity picture" assets/activity.svg
+          git commit -m "Update profile pictures"
           git push

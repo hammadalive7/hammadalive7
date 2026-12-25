@@ -2,40 +2,19 @@
 
 Uses only the Python standard library. In GitHub Actions it reads the calendar
 with the built-in GITHUB_TOKEN. For a local test, pass a JSON file with
-[["2026-01-31", 4], ...] as the first argument.
+{"days": [["2026-01-31", 4], ...]} as the first argument.
 """
 import base64
 import datetime as dt
-import json
-import os
 import pathlib
-import sys
-import urllib.request
 
-LOGIN = os.environ.get("PROFILE_LOGIN", "hammadalive7")
+from profile_data import load
+
 ASSETS = pathlib.Path(__file__).resolve().parent.parent / "assets"
-QUERY = """query($login:String!){user(login:$login){contributionsCollection{
-contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}"""
 
-TOP = ["#2F5BFF", "#5E86FF", "#9DB8FF", "#FFD27A", "#FF8A5B"]
-LEFT = ["#1A3BC4", "#3D63DE", "#7391E8", "#D9A94E", "#D9663A"]
-RIGHT = ["#1431A6", "#2F52C4", "#5C7AD1", "#B98C3A", "#B54F28"]
-
-
-def load_days():
-    if len(sys.argv) > 1:
-        return [tuple(d) for d in json.load(open(sys.argv[1]))]
-    request = urllib.request.Request(
-        "https://api.github.com/graphql",
-        data=json.dumps({"query": QUERY, "variables": {"login": LOGIN}}).encode(),
-        headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"},
-    )
-    with urllib.request.urlopen(request, timeout=30) as response:
-        body = json.load(response)
-    if body.get("errors"):
-        raise SystemExit(f"GitHub API error: {body['errors']}")
-    weeks = body["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
-    return [(d["date"], d["contributionCount"]) for w in weeks for d in w["contributionDays"]]
+TOP = ["#3A1419", "#7F1722", "#C8202E", "#FF4A4D", "#FFC2BA"]
+LEFT = ["#290E12", "#5E1019", "#96161F", "#C9262F", "#DB857E"]
+RIGHT = ["#1F0A0D", "#470C13", "#741018", "#9C1A23", "#B5625C"]
 
 
 def longest_streak(days):
@@ -88,7 +67,7 @@ def draw(days):
     font = {w: base64.b64encode((ASSETS / f"bricolage-{w}.woff2").read_bytes()).decode() for w in ("800", "500")}
     facts = [(f"{active}", "active days"), (f"{longest_streak(days)}", "days in the longest streak"), (f"{peak}", "on the busiest day")]
     side = "".join(
-        f'<text class="p" x="64" y="{292 + i * 42}" fill="#DDE6FF"><tspan class="b" fill="#FFF7E8">{n}</tspan> {t}</text>'
+        f'<text class="p" x="64" y="{292 + i * 42}" fill="#E3C9C6"><tspan class="b" fill="#FFFFFF">{n}</tspan> {t}</text>'
         for i, (n, t) in enumerate(facts)
     )
     label = f"{total:,} contributions in the last year, {active} active days, longest streak {longest_streak(days)} days"
@@ -96,13 +75,13 @@ def draw(days):
 <style>@font-face{{font-family:B;font-weight:800;src:url(data:font/woff2;base64,{font['800']}) format("woff2")}}
 @font-face{{font-family:B;font-weight:500;src:url(data:font/woff2;base64,{font['500']}) format("woff2")}}
 .t{{font:800 92px B,system-ui,sans-serif;letter-spacing:-2.5px}}.p{{font:500 28px B,system-ui,sans-serif}}.b{{font-weight:800}}</style>
-<rect width="1280" height="480" rx="30" fill="#0B1F6B"/>
+<rect width="1280" height="480" rx="30" fill="#14090B"/>
 {''.join(shapes)}
-<text class="t" x="58" y="152" fill="#FFF7E8">{total:,}</text>
-<text class="p" x="64" y="194" fill="#DDE6FF">contributions</text><text class="p" x="64" y="228" fill="#DDE6FF">in the last year</text>
+<text class="t" x="58" y="152" fill="#FFFFFF">{total:,}</text>
+<text class="p" x="64" y="194" fill="#E3C9C6">contributions</text><text class="p" x="64" y="228" fill="#E3C9C6">in the last year</text>
 {side}
 </svg>"""
 
 
 if __name__ == "__main__":
-    (ASSETS / "activity.svg").write_text(draw(load_days()))
+    (ASSETS / "activity.svg").write_text(draw(load()["days"]))
