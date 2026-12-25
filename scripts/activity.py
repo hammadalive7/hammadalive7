@@ -12,9 +12,9 @@ from profile_data import load
 
 ASSETS = pathlib.Path(__file__).resolve().parent.parent / "assets"
 
-TOP = ["#3A1419", "#7F1722", "#C8202E", "#FF4A4D", "#FFC2BA"]
-LEFT = ["#290E12", "#5E1019", "#96161F", "#C9262F", "#DB857E"]
-RIGHT = ["#1F0A0D", "#470C13", "#741018", "#9C1A23", "#B5625C"]
+TOP = ["#123A5C", "#0E68A8", "#1C9CEB", "#6CD0FF", "#E2F6FF"]
+LEFT = ["#0D2A44", "#0A4C7D", "#1274B3", "#3C9FD0", "#9CC7DA"]
+RIGHT = ["#0A2136", "#083C64", "#0D5A8D", "#2B7FAB", "#7AA6BA"]
 
 
 def longest_streak(days):
@@ -67,7 +67,7 @@ def draw(days):
     font = {w: base64.b64encode((ASSETS / f"bricolage-{w}.woff2").read_bytes()).decode() for w in ("800", "500")}
     facts = [(f"{active}", "active days"), (f"{longest_streak(days)}", "days in the longest streak"), (f"{peak}", "on the busiest day")]
     side = "".join(
-        f'<text class="p" x="64" y="{292 + i * 42}" fill="#E3C9C6"><tspan class="b" fill="#FFFFFF">{n}</tspan> {t}</text>'
+        f'<text class="p" x="64" y="{292 + i * 42}" fill="#C3DCEC"><tspan class="b" fill="#FFFFFF">{n}</tspan> {t}</text>'
         for i, (n, t) in enumerate(facts)
     )
     label = f"{total:,} contributions in the last year, {active} active days, longest streak {longest_streak(days)} days"
@@ -75,10 +75,10 @@ def draw(days):
 <style>@font-face{{font-family:B;font-weight:800;src:url(data:font/woff2;base64,{font['800']}) format("woff2")}}
 @font-face{{font-family:B;font-weight:500;src:url(data:font/woff2;base64,{font['500']}) format("woff2")}}
 .t{{font:800 92px B,system-ui,sans-serif;letter-spacing:-2.5px}}.p{{font:500 28px B,system-ui,sans-serif}}.b{{font-weight:800}}</style>
-<rect width="1280" height="480" rx="30" fill="#14090B"/>
+<rect width="1280" height="480" rx="30" fill="#071B2E"/>
 {''.join(shapes)}
 <text class="t" x="58" y="152" fill="#FFFFFF">{total:,}</text>
-<text class="p" x="64" y="194" fill="#E3C9C6">contributions</text><text class="p" x="64" y="228" fill="#E3C9C6">in the last year</text>
+<text class="p" x="64" y="194" fill="#C3DCEC">contributions</text><text class="p" x="64" y="228" fill="#C3DCEC">in the last year</text>
 {side}
 </svg>"""
 

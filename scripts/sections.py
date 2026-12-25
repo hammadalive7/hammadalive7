@@ -35,18 +35,19 @@ LOG = [
     "init: computer science degree, AI and ML",
 ]
 
+# Flutter blue, from quiet to busy.
 THEMES = {
     "dark": dict(
-        lv=["#1d1518", "#4a0f16", "#8a141f", "#cc1c2a", "#ff3b40", "#ff938c"],
-        cal=["#1c2128", "#5c121a", "#971823", "#d9202e", "#ff5a57"],
-        name="#ff2f38", name2="#ff6a66", ink="#f0f3f6", dim="#9198a1", acc="#ff5a5c", bg="#0d1117",
-        lang=["#ff2f38", "#f0e4dc", "#ff938c", "#a3202b", "#8d8a8c", "#5b3a3e"],
+        lv=["#101a24", "#0b3350", "#0a5a94", "#0c86d8", "#2bb3fb", "#b5e6ff"],
+        cal=["#1c2128", "#0c3a5e", "#0a66a8", "#1396ee", "#6fd0ff"],
+        name="#1fa8f7", name2="#7fd6ff", ink="#f0f3f6", dim="#9198a1", acc="#54c5f8", bg="#0d1117",
+        lang=["#1fa8f7", "#e8f1f7", "#9adfff", "#0b5a94", "#85909a", "#334a5c"],
     ),
     "light": dict(
-        lv=["#f7eeed", "#ffcfcb", "#ff9d98", "#f2595a", "#d21f2f", "#7d0d19"],
-        cal=["#ebedf0", "#ffc4bf", "#ff8d88", "#ea3f47", "#a80f20"],
-        name="#d9152a", name2="#ef4048", ink="#1f2328", dim="#59636e", acc="#c4122a", bg="#ffffff",
-        lang=["#d9152a", "#3a2a2c", "#ff8d88", "#7d0d19", "#8f8588", "#d9c5c3"],
+        lv=["#edf4f9", "#c4e4f8", "#86c8f1", "#3a9fe0", "#0a6fc0", "#063a69"],
+        cal=["#ebedf0", "#b9e0f9", "#72bff0", "#1c8ad8", "#074f8c"],
+        name="#0b78d0", name2="#3b9be6", ink="#1f2328", dim="#59636e", acc="#0a68b5", bg="#ffffff",
+        lang=["#0b78d0", "#1e2f3d", "#86c8f1", "#063a69", "#86929c", "#cddbe5"],
     ),
 }
 
@@ -112,14 +113,15 @@ def heading(c, x, y, title, command, phone):
     return path(c["name"], [box(x, y - 12, 13, 2.5)]) + text(x + 24, y, size, c["ink"], title + more)
 
 
-def save(name, width, height, label, css, motion, body):
+def save(name, width, height, label, css, motion, body, space=0):
+    """space is the empty room above a section, so sections do not touch."""
     font = {w: base64.b64encode((ASSETS / f"mono-{w}.woff2").read_bytes()).decode() for w in (500, 800)}
     faces = "".join(
         f'@font-face{{font-family:J;font-weight:{w};src:url(data:font/woff2;base64,{f}) format("woff2")}}'
         for w, f in font.items()
     )
     (ASSETS / f"{name}.svg").write_text(
-        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="{width}" height="{height}"'
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {-space} {width} {height + space}" width="{width}" height="{height + space}"'
         f' role="img" aria-label="{label}"><style>{faces}'
         "text{font-family:J,ui-monospace,Menlo,Consolas,monospace;white-space:pre}.b{font-weight:800}.m{font-weight:500}"
         f"{css}@media (prefers-reduced-motion:no-preference){{{motion}}}"
@@ -234,7 +236,7 @@ def stats(data, mode, phone):
         (f"{data['stars']}", data["stars"], "stars"),
     ]
     if phone:  # shorter names
-        bars = [(a, b, name) for (a, b, _), name in zip(bars, ("this year", "repos", "apps", "pulls", "stars"))]
+        bars = [(a, b, name) for (a, b, _), name in zip(bars, ("contribs", "repos", "apps", "pulls", "stars"))]
     body = [heading(c, 0, 18, "stats", "", phone)]
     # Bars: stacked squares on a log scale, so small numbers stay visible
     cell, step, cols = (11, 12.6, 5) if phone else (13, 15, 6)
@@ -287,7 +289,7 @@ def stats(data, mode, phone):
         height = floor + 36
     label = ", ".join(f"{v} {n}" for v, _, n in bars) + ". Languages: " + ", ".join(f"{n} {p:.0f}%" for (n, _), p in zip(langs, share))
     save(file_name("stats", mode, phone), width, round(height), label, "",
-         ".s{animation:s 14s steps(1) infinite both}@keyframes s{0%{opacity:0}1%,94%{opacity:1}95%,100%{opacity:0}}", body)
+         ".s{animation:s 14s steps(1) infinite both}@keyframes s{0%{opacity:0}1%,94%{opacity:1}95%,100%{opacity:0}}", body, 30)
 
 
 def streak(data, mode, phone):
@@ -355,7 +357,7 @@ def streak(data, mode, phone):
     label = "Contribution calendar for the last year. " + ". ".join(" ".join(f).strip() for f in facts)
     save(file_name("streak", mode, phone), width, round(height), label, "",
          ".s{animation:s 14s steps(1) infinite both}@keyframes s{0%{opacity:0}1%,90%{opacity:1}91%,100%{opacity:0}}"
-         ".now{animation:now 1.6s steps(1) infinite}@keyframes now{50%{opacity:.25}}", body)
+         ".now{animation:now 1.6s steps(1) infinite}@keyframes now{50%{opacity:.25}}", body, 30)
 
 
 def file_name(section, mode, phone):
