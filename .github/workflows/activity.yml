@@ -5,8 +5,8 @@ on:
     - cron: "23 3 * * *"
   workflow_dispatch:
     inputs:
-      header:
-        description: Draw the header again too
+      everything:
+        description: Draw every card again, not only the numbers
         type: boolean
         default: false
 
@@ -22,8 +22,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          python3 scripts/sections.py ${{ inputs.header && '--all' || '' }}
-          python3 scripts/activity.py
+          python3 scripts/cards.py ${{ inputs.everything && '--all' || '' }}
       - name: Save the pictures if they changed
         run: |
           git add assets

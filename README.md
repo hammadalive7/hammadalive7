@@ -1,81 +1,64 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-dark-phone.svg">
-  <source media="(max-width: 600px)" srcset="assets/header-light-phone.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Hammad Ali. Flutter and mobile app developer in Islamabad, Pakistan. 127k+ store downloads, 30+ apps shipped for iPhone and Android, 80+ clients. I lead a small team for design, web, backend and testing.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/room-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/room-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/room-dark.svg">
+  <img src="assets/room-light.svg" width="100%" alt="Pixel art of a developer room. A sign says Hammad Ali, the monitor runs Flutter builds and test phones stand on a shelf.">
 </picture>
-
-I build new apps, and I fix apps that AI tools or other developers left half done.
-
-**[Portfolio](https://hammadalive.vercel.app/)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/hammadalive/)** &nbsp;&nbsp; **[Hire me on Fiverr](https://www.fiverr.com/hammadalive2)** &nbsp;&nbsp; **[hammadali1810@gmail.com](mailto:hammadali1810@gmail.com)**
-
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/about-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/about-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <img src="assets/about-light.svg" width="100%" alt="Hammad Ali. Mobile and product engineer, co-founder of Devupix. I design, build and ship iOS and Android apps, from the first idea to the store release. I take care of the parts that have to be right: payments that never charge twice, bookings that never collide, and data that survives a bad connection. Islamabad, Pakistan. Clients in the US, Germany, UK and Portugal.">
+</picture>
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-dark-phone.svg">
   <source media="(max-width: 600px)" srcset="assets/stats-light-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="100%" alt="My GitHub numbers and main languages. Most of my public repos are in Dart.">
+  <img src="assets/stats-light.svg" width="100%" alt="30+ apps shipped, 80+ clients, 127k+ store downloads, and my best GitHub streak.">
 </picture>
+
+<p align="center">
+  <a href="https://hammadalive.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" width="160" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/hammadalive/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="160" alt="LinkedIn"></picture></a>
+  <a href="https://www.fiverr.com/hammadalive2"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-fiverr-dark.svg"><img src="assets/link-fiverr-light.svg" width="160" alt="Hire me on Fiverr"></picture></a>
+  <a href="mailto:hammadali1810@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" width="160" alt="Email me"></picture></a>
+</p>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/streak-dark-phone.svg">
-  <source media="(max-width: 600px)" srcset="assets/streak-light-phone.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg">
-  <img src="assets/streak-light.svg" width="100%" alt="My contribution calendar for the last year, with my current and longest streak.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/experience-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/experience-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
+  <img src="assets/experience-light.svg" width="100%" alt="Experience. 2026 to now: Co-founder and lead mobile engineer, Devupix. 2025 to 2026: Lead mobile engineer for Agent Polar, MOTIV MOUSE LLC. 2024 to 2025: Flutter developer, full-time, CodedHarmony. 2023 to now: Freelance software engineer, Fiverr and Upwork. 2020 to 2024: Bachelor's in Computer Science, Air University.">
+</picture>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/apps-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/apps-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/apps-dark.svg">
+  <img src="assets/apps-light.svg" width="100%" alt="Apps in the stores">
 </picture>
 
-## Apps in the stores
+<p align="center">
+  <a href="https://apps.apple.com/us/app/agent-polar/id6756155827"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-agent-polar-dark.svg"><img src="assets/app-agent-polar-light.svg" width="412" alt="Agent Polar. Learn cybersecurity, Python and AI with missions, XP and leaderboards. 4.9 on the App Store."></picture></a>
+  <a href="https://apps.apple.com/us/app/atuspa-wellness-beauty/id6761166634"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-atuspa-dark.svg"><img src="assets/app-atuspa-light.svg" width="412" alt="ATuSpa. Wellness marketplace in Tenerife. Two people can never book the same time slot."></picture></a>
+  <a href="https://apps.apple.com/us/app/curenatural-ayurveda/id6749324237"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-curenatural-dark.svg"><img src="assets/app-curenatural-light.svg" width="412" alt="CureNatural. Personal Ayurveda plans for food, herbs and exercise, with an AI recipe generator."></picture></a>
+  <a href="https://apps.apple.com/us/app/prayer-wall-hope-rises/id6828360206"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-prayer-wall-dark.svg"><img src="assets/app-prayer-wall-light.svg" width="412" alt="Prayer Wall. A prayer community for Hope Rises. Flutter and Supabase, with a Next.js dashboard."></picture></a>
+  <a href="https://apps.apple.com/us/app/lookup-focus-app-to-unplug/id6742800483"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-lookup-dark.svg"><img src="assets/app-lookup-light.svg" width="412" alt="LookUp. Locks your apps until you do something real, like a short walk or a photo of the sky."></picture></a>
+  <a href="https://play.google.com/store/apps/details?id=ai.foodjournal.calories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-food-journal-dark.svg"><img src="assets/app-food-journal-light.svg" width="412" alt="Food Journal. Log a meal with text, a photo or your voice. AI counts the calories and explains how."></picture></a>
+</p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/agent-polar.webp" width="100%" alt="Agent Polar screens: lessons in cyber security and Python">
-      <p><b>Agent Polar</b><br>Learn cyber security, Python and AI with short missions, quizzes and leaderboards. Rated 4.9 on the US App Store.</p>
-      <p><a href="https://apps.apple.com/us/app/agent-polar/id6756155827">App Store</a> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.agentpolar.app">Google Play</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/atuspa.webp" width="100%" alt="ATuSpa screens: search, home and a professional's profile">
-      <p><b>ATuSpa</b><br>Book beauty and wellness services in Tenerife and pay with Stripe. Each slot is held during payment, so nobody books it twice.</p>
-      <p><a href="https://apps.apple.com/us/app/atuspa-wellness-beauty/id6761166634">App Store</a> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.atuspa3.shebeauty">Google Play</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/curenatural.webp" width="100%" alt="CureNatural screens: recipes, daily routine and meal plan">
-      <p><b>CureNatural</b><br>Ayurveda wellness plans for food, routine and progress, with an AI recipe generator.</p>
-      <p><a href="https://apps.apple.com/us/app/curenatural-ayurveda/id6749324237">App Store</a> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.ayurveda.curenatural">Google Play</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/prayer-wall.webp" width="100%" alt="Prayer Wall screens: welcome, prayer wall and a prayer">
-      <p><b>Prayer Wall</b><br>A prayer community app on Flutter and Supabase, with a Next.js dashboard for the staff.</p>
-      <p><a href="https://apps.apple.com/us/app/prayer-wall-hope-rises/id6828360206">App Store</a> &nbsp; <a href="https://play.google.com/store/apps/details?id=com.hoperises.prayerwall">Google Play</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/lookup.webp" width="100%" alt="LookUp screens: app blocking and time away from the phone">
-      <p><b>LookUp</b><br>Blocks distracting apps and shows how much time you spend away from your phone.</p>
-      <p><a href="https://apps.apple.com/us/app/lookup-focus-app-to-unplug/id6742800483">App Store</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/food-journal.webp" width="100%" alt="Food Journal screens: meal log and calories explained by AI">
-      <p><b>Food Journal</b><br>Log a meal with text, a photo or your voice. AI counts the calories and explains how.</p>
-      <p><a href="https://play.google.com/store/apps/details?id=ai.foodjournal.calories">Google Play</a></p>
-    </td>
-  </tr>
-</table>
+Also on Google Play: [Agent Polar](https://play.google.com/store/apps/details?id=com.agentpolar.app), [ATuSpa](https://play.google.com/store/apps/details?id=com.atuspa3.shebeauty), [CureNatural](https://play.google.com/store/apps/details?id=com.ayurveda.curenatural), [Prayer Wall](https://play.google.com/store/apps/details?id=com.hoperises.prayerwall). More apps are in my [portfolio](https://hammadalive.vercel.app/).
 
-More apps are in my [portfolio](https://hammadalive.vercel.app/).
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/stack-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="What I work with. Mobile: Flutter, Dart, Swift, React Native, Riverpod, BLoC, GetX. Backend: Firebase, Supabase, REST APIs, Node.js, FastAPI, Next.js. Payments: Stripe, RevenueCat, in-app purchases, subscriptions. AI: TensorFlow Lite, LangChain, OpenAI APIs, RAG, chatbots. Release: Codemagic CI/CD, staged rollouts, forced updates, Crashlytics.">
+</picture>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/year-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/year-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg">
+  <img src="assets/year-light.svg" width="100%" alt="My year in code, drawn as a small city. Each block is one day.">
+</picture>
 
-## What I work with
-
-- **Apps:** Flutter, Dart, React Native, Riverpod, BLoC, GetX
-- **Backend:** Supabase, Firebase, Node.js, FastAPI
-- **Payments:** Stripe, in-app purchases, RevenueCat
-- **AI:** RAG, LangChain, TensorFlow Lite, Claude Code, Cursor
-- **Release:** Codemagic, App Store Connect, Google Play Console
-
-## My year in code
-
-<img src="assets/activity.svg" width="100%" alt="3D view of my GitHub contributions in the last year. Each block is one day.">
-
-Each block is one day. Most of my work is in private client repositories. The picture updates every day.
+Each block is one day. Most of my work is in private client repositories. This picture updates every day.
