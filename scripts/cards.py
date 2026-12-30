@@ -59,7 +59,8 @@ STACK = [
         ("search", "RAG/systems"), ("modelcontextprotocol", "MCP/servers"),
     ]),
     ("Web and/tools", [
-        ("typescript", "TypeScript"), ("react", "React"), ("nextdotjs", "Next.js"), ("tailwindcss", "Tailwind/CSS"), ("figma", "Figma"),
+        ("typescript", "TypeScript"), ("react", "React"), ("nextdotjs", "Next.js"), ("tailwindcss", "Tailwind/CSS"),
+        ("posthog", "PostHog"), ("resend", "Resend"), ("cloudflare", "Cloudflare"), ("figma", "Figma"),
         ("postman", "Postman"), ("jira", "Jira"), ("androidstudio", "Android/Studio"), ("cplusplus", "C and C++"),
     ]),
 ]
@@ -244,13 +245,15 @@ def stack(data, mode, phone):
     """Every tool in its own slot, like an inventory in a game."""
     c = THEMES[mode]
     logos = json.loads((ASSETS / "logos.json").read_text())
-    width, columns = (420, 3) if phone else (880, 9)
-    left, pitch, tall = (24, 124, 92) if phone else (138, 80, 98)
+    width = 420 if phone else 880
+    left, tall = (24, 92) if phone else (138, 98)
     slot, edge = (c["slot"], c["line"])
     body, spots, y = [title(c, 24, 44, "Stack")], [], 78 if phone else 72
     total = f"{sum(len(tools) for _, tools in STACK)} tools"
     body.append(text(width - 24, 43, 21, c["dim"], total.upper(), "Z", ' text-anchor="end" letter-spacing=".6"'))
     for group, tools in STACK:
+        columns = 3 if phone else 6 if len(tools) == 12 else 9
+        pitch = 124 if phone else 720 / columns
         if phone:
             body.append(text(24, y + 12, 25, c["ink"], group.replace("/", " "), "Z", ' letter-spacing=".5"'))
             y += 28
